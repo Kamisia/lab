@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Laser beam path through three prisms</title>
+  <desc id="desc">The laser starts at (0, 0), hits prism 2 at (10, 0), prism 1 at (10, 10), then prism 3 at (30, 10), and exits at 45 degrees. Prism 4 at (20, 0) is not hit.</desc>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#526dff"/></marker>
+    <marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#30b84a"/></marker>
+    <marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#ff4545"/></marker>
+    <marker id="orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#ffb000"/></marker>
+  </defs>
+  <rect width="960" height="640" fill="#101418"/>
+  <g stroke="#697078" stroke-dasharray="4 4" stroke-width="1">
+    <path d="M100 60V560 M210 60V560 M320 60V560 M430 60V560 M540 60V560 M650 60V560 M760 60V560 M870 60V560 M60 540H920 M60 430H920 M60 320H920 M60 210H920 M60 100H920"/>
+  </g>
+  <g fill="#dce3ea" font-family="Arial, sans-serif" font-size="16">
+    <text x="94" y="590">0</text><text x="310" y="590">10</text><text x="530" y="590">20</text><text x="750" y="590">30</text><text x="902" y="590">x</text>
+    <text x="30" y="546">0</text><text x="22" y="326">10</text><text x="22" y="106">20</text><text x="28" y="65">y</text>
+  </g>
+  <g fill="none" stroke-width="8">
+    <path d="M100 540H306" stroke="#526dff" marker-end="url(#blue)"/>
+    <path d="M320 540V334" stroke="#30b84a" marker-end="url(#green)"/>
+    <path d="M320 320H746" stroke="#ff4545" marker-end="url(#red)"/>
+    <path d="M760 320 900 180" stroke="#ffb000" marker-end="url(#orange)"/>
+  </g>
+  <circle cx="100" cy="540" r="11" fill="#526dff"/>
+  <circle cx="320" cy="540" r="11" fill="#30b84a"/>
+  <circle cx="320" cy="320" r="11" fill="#ff4545"/>
+  <circle cx="760" cy="320" r="11" fill="#ffb000"/>
+  <circle cx="540" cy="540" r="11" fill="#969da5"/>
+  <g fill="#fff" font-family="Arial, sans-serif" font-size="18">
+    <text x="75" y="515">Start</text><text x="337" y="520">#2 (+90°)</text>
+    <text x="337" y="300">#1 (−90°)</text><text x="715" y="355">#3 (+45°)</text>
+    <text x="510" y="515">#4 (0°)</text>
+  </g>
+</svg>
